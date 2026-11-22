@@ -707,7 +707,7 @@ export const projects: Project[] = [
         slug: 'privacy',
         title: 'Privacy Policy',
         description: 'What Astakademia stores, where, who can see it, and how to delete your account and everything in it.',
-        dated: 'Effective 20 November 2026',
+        dated: 'Effective 23 November 2026',
         intro: 'Astakademia keeps a lecturer’s workload: semesters, courses, timetables, teaching files and tasks. It is provided by Mohd Hafiz bin Md Hanif, trading as HackEduTech Labs, in Malaysia. This policy explains what the app stores and what happens to it.',
         sections: [
           {
@@ -716,7 +716,7 @@ export const projects: Project[] = [
               {
                 kind: 'bullets',
                 items: [
-                  'The work you enter: semesters, courses, groups, class slots, weekly plans, links to course materials, teaching records, the status of your ISO teaching file items, and tasks.',
+                  'The work you enter for each part of your workload: semesters, courses, groups, timetables, the academic calendar and class changes, weekly plans, course materials, teaching records and the ISO teaching file; tasks; supervised students with their milestones, meetings and action items; research projects, grants and their spending; publications; consultancy work; innovations; and service roles, with any evidence files you add.',
                   'Your account: an account number, and the Apple or Google sign-in you used. From Apple or Google, Astakademia keeps only the account identifier they give it and your email address when they say it is verified. It never sees your Apple or Google password.',
                   'Your devices: the name of each device you add, and a key for each one. The server keeps only a scrambled form (a hash) of each key, so the key itself cannot be read back from the server.',
                 ],
@@ -751,7 +751,13 @@ export const projects: Project[] = [
           {
             heading: 'The camera',
             blocks: [
-              'On the iPad, the camera is used only when you choose to scan the code your Mac shows to add the iPad. The camera picture is read on the iPad and is not stored or sent anywhere.',
+              'On the iPad, the camera is used only when you choose to: to scan the code your Mac shows to add the iPad, to photograph an absence document such as a medical certificate (MC), or to photograph evidence for a service record. A scan is read on the iPad and not kept. A photo you choose to keep is saved with that record like any other file you add, as described below.',
+            ],
+          },
+          {
+            heading: 'Your calendar',
+            blocks: [
+              'On the iPad and the Mac, Astakademia can show events from the calendars on that device, if you allow it and then choose which calendars to show in Tetapan. Events are read on the device whenever Utama is shown and are kept only while the app is open. They are not saved by Astakademia, not sent to its server or anyone else, and Astakademia never adds to or changes your calendar. You can turn calendar access off at any time in the device’s Settings.',
             ],
           },
           {
@@ -763,7 +769,20 @@ export const projects: Project[] = [
           {
             heading: 'Student information',
             blocks: [
-              'This version does not store student records such as names, attendance or marks. If a later version does, this policy will describe it before that version is released.',
+              'Astakademia keeps the student records a lecturer needs for UPSI’s teaching file and for supervision:',
+              {
+                kind: 'bullets',
+                items: [
+                  'For each course group: students’ names and matric numbers, coursework marks, attendance, and absences with their reason and any document you attach, such as an MC slip or a release letter.',
+                  'From the joining page, the details a student gives when joining your class: name, matric number, home state, interests, and answers to a learning-style questionnaire.',
+                  'From the attendance page, the student’s matric number for each class they sign in to.',
+                  'Students you supervise: name, matric number, programme, thesis title, dates, milestones, meeting notes and action items.',
+                  'Theses and manuscripts you examine or review: their title, the institution and, if you add it, the candidate’s name.',
+                ],
+              },
+              'These records belong to your account, like the rest of your work, and are kept on your devices and on Astakademia’s server. Only your account can see them; students cannot see each other’s details. They are not used for anything else: not shown to anyone else, not sent to any AI service, and not used for advertising or analytics.',
+              'The joining and attendance pages keep a random identifier in the student’s browser and send it with each submission, so you can see when two students signed in from the same phone. It contains nothing about the student. Cloudflare, which runs the server, sees each phone’s internet (IP) address when the page is used; Astakademia does not store it.',
+              'A student record is removed from the server and your devices when you delete it, when you delete a semester’s records, or when you delete your account. Students who want their details removed can ask their lecturer.',
             ],
           },
           {

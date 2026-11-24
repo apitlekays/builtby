@@ -757,7 +757,7 @@ export const projects: Project[] = [
           {
             heading: 'Your calendar',
             blocks: [
-              'On the iPad and the Mac, Astakademia can show events from the calendars on that device, if you allow it and then choose which calendars to show in Tetapan. Events are read on the device whenever Utama is shown and are kept only while the app is open. They are not saved by Astakademia, not sent to its server or anyone else, and Astakademia never adds to or changes your calendar. You can turn calendar access off at any time in the device’s Settings.',
+              'On the iPad and the Mac, Astakademia can show events from the calendars on that device, if you allow it and then choose which calendars to show in Tetapan. Events are read on the device whenever Utama is shown and are kept only while the app is open. They are not saved by Astakademia or sent to its server, with one exception: when you add a note from an event, the note keeps that event’s title, the day you made it from and the calendar’s identifier for the event, so the note can name the event on your other devices. Like the rest of your notes, these are stored on Astakademia’s server and are deleted with the note. Astakademia never adds to or changes your calendar. You can turn calendar access off at any time in the device’s Settings.',
             ],
           },
           {

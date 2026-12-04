@@ -1110,6 +1110,231 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: 'cooliyyah',
+    search: {
+      title: 'Cooliyyah: a live studio for teaching | builtby.',
+      description:
+        'Teach live like a broadcast: notes, polls and students composed into one picture with the lecturer, stepped through with one Next control. Students join from a browser.',
+    },
+    name: 'Cooliyyah',
+    kind: 'app',
+    audience: 'teachers',
+    status: 'in-development',
+    icon: { monogram: 'Co', framed: true },
+    platforms: ['macOS', 'Web'],
+    tagline: 'A live studio for teaching: the lecturer presents, the app mixes the picture, and students join from a link.',
+    notice: 'Cooliyyah is in development. Lecturers can sign up, and each new account waits on a list until it is approved.',
+    about: [
+      'Cooliyyah is a live studio for teaching. A lecturer’s desktop app composes the camera, animated notes, polls and student video into one picture and sends it to students, who join from a browser with nothing to install.',
+      'Meet, Zoom and Webex treat notes and slides as a separate shared screen. In Cooliyyah they arrive beside the lecturer in the same picture, and the lecturer steps through a prepared lesson with a single Next control.',
+    ],
+    features: [
+      {
+        title: 'One picture',
+        detail: 'Notes, images, polls and students are composed with the lecturer into one programme. There is no switch into screen sharing.',
+      },
+      {
+        title: 'One control',
+        detail: 'A lesson is a rundown of cues prepared in advance. Next moves through it from the Space bar, a clicker or the largest button on the controller.',
+      },
+      {
+        title: 'Students join from a link',
+        detail: 'No account and no install. Students follow on a phone or laptop, send messages, ask questions, vote and raise a hand.',
+      },
+      {
+        title: 'Nobody goes on air by surprise',
+        detail: 'A student is always asked first, sees a preview of themselves, and can decline.',
+      },
+      {
+        title: 'Any device is a controller',
+        detail: 'Pair a tablet or phone with a short code and run the class from it: next cue, polls, the queue of raised hands.',
+      },
+      {
+        title: 'Works on a weak connection',
+        detail: 'A low-bandwidth mode gives students the audio with the notes as text.',
+      },
+    ],
+    facts: [
+      { label: 'Studio runs on', value: 'macOS, with Windows to follow' },
+      { label: 'Students and controllers', value: 'Any modern browser, on a phone, tablet or computer' },
+      { label: 'Languages', value: 'English and Bahasa Malaysia' },
+      { label: 'Your data', value: 'On Cooliyyah’s own server; class recordings stay on the lecturer’s computer' },
+      { label: 'By', value: 'HackEduTech Labs' },
+    ],
+    actions: [],
+    docs: [
+      {
+        slug: 'privacy',
+        title: 'Privacy Policy',
+        description: 'What Cooliyyah stores about lecturers and students, where it is kept, how long, and how to have it removed.',
+        dated: 'Effective 4 December 2026',
+        intro: 'Cooliyyah is a live studio for teaching. A lecturer teaches from the Cooliyyah studio app, students follow the class in a web browser, and a phone or tablet can run the class as a controller. Cooliyyah is provided by Mohd Hafiz bin Md Hanif, trading as HackEduTech Labs, in Malaysia. This policy explains what Cooliyyah stores and what happens to it.',
+        sections: [
+          {
+            heading: 'What Cooliyyah stores about lecturers',
+            blocks: [
+              {
+                kind: 'bullets',
+                items: [
+                  'Your account: your name, email address, language, and how you sign in (Google, Microsoft or a link sent to your email). From Google or Microsoft, Cooliyyah keeps only the account identifier they give it, your name, and your email address when they confirm it is verified. It never sees your Google or Microsoft password.',
+                  'Your teaching: courses, lessons and their cues, speaker notes, polls, themes, and the images and other files you upload. Uploaded images are saved again without their hidden details, such as camera and location data.',
+                  'Class lists, if you add them: each student’s name and, if you choose, their email address and student number.',
+                  'Your sign-ins and paired devices: Cooliyyah keeps only a scrambled form (a hash) of each sign-in key, so the key itself cannot be read back from the server.',
+                ],
+              },
+            ],
+          },
+          {
+            heading: 'What Cooliyyah stores about students',
+            blocks: [
+              'Students do not create an account. To join a class they open the lecturer’s link and give a display name.',
+              {
+                kind: 'bullets',
+                items: [
+                  'The display name, and when the student joined and left the class.',
+                  'What the student sends during the class: messages, questions, poll votes, raised hands and reactions. In an anonymous poll, the vote is stored without the student’s name. A question asked anonymously is hidden from other students, but the lecturer can see who asked it.',
+                  'A random key kept in the student’s browser, so they can rejoin the same class if the connection drops. The server keeps only a scrambled form of it, and it is not used to follow the student across classes.',
+                ],
+              },
+              'Before a student enters a class, the join screen says what is collected, for how long, and whether the class is being recorded.',
+            ],
+          },
+          {
+            heading: 'Camera, microphone and the live class',
+            blocks: [
+              'A student’s camera and microphone are used only when the student turns them on or accepts an invitation to come on stage. The student sees a preview first and can decline.',
+              'Live audio and video travel through Cooliyyah’s media server over encrypted connections. The server passes them on to the class and does not record them.',
+            ],
+          },
+          {
+            heading: 'Recordings',
+            blocks: [
+              'A lecturer can record a class. The recording is saved on the lecturer’s own computer, not on Cooliyyah’s server, and stays there unless the lecturer chooses to share it. Students are told on the join screen when a class is recorded.',
+            ],
+          },
+          {
+            heading: 'Where it is kept and who can see it',
+            blocks: [
+              'Cooliyyah runs on its own server, not on a shared cloud platform. Everything travels to and from it over encrypted connections. Emails with sign-in links are sent through Cloudflare Email Service.',
+              'Each lecturer’s courses, lessons, files and classes belong to their account. Other lecturers cannot see or change them, and the server checks this on every request.',
+            ],
+          },
+          {
+            heading: 'What Cooliyyah does not do',
+            blocks: [
+              {
+                kind: 'bullets',
+                items: [
+                  'No advertising, no analytics and no tracking, and no third-party scripts in Cooliyyah’s pages.',
+                  'Nothing is sold or shared with anyone, or used for anything other than running your classes.',
+                  'No network (IP) addresses are stored. The security log keeps only a scrambled form of them, for 90 days.',
+                ],
+              },
+            ],
+          },
+          {
+            heading: 'Signing in with Google or Microsoft',
+            blocks: [
+              'When you sign in, Google or Microsoft shows its own sign-in screen under its own privacy policy: [Google’s](https://policies.google.com/privacy) or [Microsoft’s](https://www.microsoft.com/privacy/privacystatement). Cooliyyah asks only for your sign-in, name and email address, nothing from your mail, files or calendar.',
+              'Cooliyyah’s use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.',
+            ],
+          },
+          {
+            heading: 'Cookies',
+            blocks: [
+              'Cooliyyah uses only the cookies it needs to sign you in: one that keeps you signed in, and a short-lived one used during sign-in with Google or Microsoft. There are no advertising or tracking cookies.',
+            ],
+          },
+          {
+            heading: 'How long it is kept',
+            blocks: [
+              {
+                kind: 'bullets',
+                items: [
+                  'Students’ names are removed from a class 12 months after it ends, and their messages, questions and other class activity are deleted at the same time. Poll totals are kept without names.',
+                  'Lessons, files and other content you delete are removed for good after 30 days.',
+                  'Unused sign-in links expire after 15 minutes, and sign-ins after 30 days.',
+                  'Your account and teaching content are kept while your account exists.',
+                ],
+              },
+            ],
+          },
+          {
+            heading: 'Your rights and having data removed',
+            blocks: [
+              'Under Malaysia’s Personal Data Protection Act 2010, you can ask for a copy of your personal data, have it corrected, or have it deleted. Lecturers can write to the address below to close their account and delete their teaching content. Students can ask their lecturer, or write to the same address, to have their details removed from a class.',
+            ],
+          },
+          {
+            heading: 'Changes to this policy',
+            blocks: ['If this policy changes, the new version will be posted on this page with a new effective date.'],
+          },
+          {
+            heading: 'Contact',
+            blocks: ['Questions about privacy: [hello@hackedu.tech](mailto:hello@hackedu.tech).'],
+          },
+        ],
+      },
+      {
+        slug: 'terms',
+        title: 'Terms of Service',
+        description: 'The terms for using Cooliyyah: the waitlist, your account, your classes and students, fair use, and who to contact.',
+        dated: 'Effective 4 December 2026',
+        intro: 'Cooliyyah is provided by Mohd Hafiz bin Md Hanif, trading as HackEduTech Labs, in Malaysia (“we”). By using Cooliyyah, as a lecturer or as a student joining a class, you agree to these terms.',
+        sections: [
+          {
+            heading: 'In development',
+            blocks: [
+              'Cooliyyah is in development. Features may change or be removed, and the service may sometimes be unavailable. Keep your own copies of anything you cannot afford to lose.',
+            ],
+          },
+          {
+            heading: 'Lecturer accounts',
+            blocks: [
+              'Anyone can sign up as a lecturer with Google, Microsoft or an emailed link. A new account waits on a list until we approve it, and we may decline, suspend or close an account, for example if these terms are broken. Keep your sign-in and your paired devices secure, and remove a device you no longer use.',
+            ],
+          },
+          {
+            heading: 'Your content and your students',
+            blocks: [
+              'What you upload and create remains yours. You give us permission to store it and show it to the people you teach, only to run your classes.',
+              'You are responsible for having the right to use what you upload, and for collecting and using students’ information under your institution’s rules and the law, including telling students when a class is recorded.',
+            ],
+          },
+          {
+            heading: 'Joining a class',
+            blocks: [
+              'Students join a class through the lecturer’s link and take part under the lecturer’s rules. Use a display name that is not misleading, and do not record, share or publish other people’s video, voice or messages without their consent.',
+            ],
+          },
+          {
+            heading: 'Using Cooliyyah fairly',
+            blocks: [
+              'Use Cooliyyah lawfully and respectfully. Do not harass anyone, share unlawful material, try to reach other people’s accounts or classes, overload the service, or get around its limits.',
+            ],
+          },
+          {
+            heading: 'No warranty, and limits on liability',
+            blocks: [
+              'Cooliyyah is provided as is. To the extent the law allows, we are not liable for lost data, interrupted classes, or decisions made on the basis of what the service shows.',
+              'Nothing in these terms takes away rights you have under consumer law that cannot be excluded.',
+            ],
+          },
+          {
+            heading: 'Changes and the law that applies',
+            blocks: [
+              'If these terms change, the new version will be posted on this page with a new effective date. These terms are governed by the laws of Malaysia, without limiting the consumer protections of the country where you live.',
+            ],
+          },
+          {
+            heading: 'Contact',
+            blocks: ['Write to [hello@hackedu.tech](mailto:hello@hackedu.tech). See also the [privacy policy](/cooliyyah/privacy).'],
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: 'spectre-ui',
     name: 'Spectre UI',
     kind: 'open-source',

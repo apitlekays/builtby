@@ -1120,7 +1120,7 @@ export const projects: Project[] = [
     kind: 'app',
     audience: 'teachers',
     status: 'in-development',
-    icon: { monogram: 'Co', framed: true },
+    icon: { src: '/icons/cooliyyah.png' },
     platforms: ['macOS', 'Web'],
     tagline: 'A live studio for teaching: the lecturer presents, the app mixes the picture, and students join from a link.',
     notice: 'Cooliyyah is in development. Lecturers can sign up, and each new account waits on a list until it is approved.',

@@ -1122,7 +1122,7 @@ export const projects: Project[] = [
     status: 'in-development',
     icon: { src: '/icons/cooliyyah.png' },
     platforms: ['macOS', 'Web'],
-    tagline: 'A live studio for teaching: the lecturer presents, the app mixes the picture, and students join from a link.',
+    tagline: 'The live studio for teaching. A whole production crew in one app, for lectures worth tuning in to.',
     notice: 'Cooliyyah is in development. Lecturers can sign up, and each new account waits on a list until it is approved.',
     about: [
       'Cooliyyah is a live studio for teaching. A lecturer’s desktop app composes the camera, animated notes, polls and student video into one picture and sends it to students, who join from a browser with nothing to install.',
